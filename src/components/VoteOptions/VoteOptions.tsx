@@ -2,7 +2,7 @@ import css from "./VoteOptions.module.css";
 import type { VoteType } from "../../types/votes";
 
 interface VoteOptionsProps {
-  canReset?: boolean;
+  canReset: boolean;
   onVote: (voteType: VoteType) => void;
   onReset: () => void;
 }
